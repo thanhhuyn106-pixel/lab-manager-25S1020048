@@ -29,6 +29,9 @@ def xem_dang_muon():
         )
     return len(danh_sach_muon)
 def tra_thiet_bi(ma_tb, so_ngay_giu):
+    if so_ngay_giu < 0:
+        return None
+
     for tb in thiet_bi:
         if tb["ma"] == ma_tb:
             if tb["nguoi_muon"] is None:
